@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Via CEP</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="h-screen flex justify-center items-center">
+
+    <div class="w-[350px] border border-black/25 rounded p-4">
+        <label for="cep">CEP</label>
+        <div class="mb-4 flex gap-3">
+            <input id="cep" class="w-full h-[40px] outline-none border-b-2 border-black/25 focus:border-violet-500" type="text" name="cep" placeholder="00000000" max="8" required>
+            <button onclick="buscarCep()" class="h-[40px] px-4 bg-violet-500 text-white rounded hover:bg-violet-700 duration-200 cursor-pointer">Buscar</button>
+        </div>
+        <label for="logradouro">Endereço</label>
+        <input id="logradouro" class="w-full h-[40px] outline-none border-b-2 border-black/25 focus:border-violet-500 mb-4" type="text" name="logradouro" placeholder="Av/Rua...">
+        <label for="bairro">Bairro</label>
+        <input id="bairro" class="w-full h-[40px] outline-none border-b-2 border-black/25 focus:border-violet-500 mb-4" type="text" name="bairro" placeholder="Bairro...">
+        <label for="localidade">Cidade</label>
+        <input id="localidade" class="w-full h-[40px] outline-none border-b-2 border-black/25 focus:border-violet-500 mb-4" type="text" name="localidade" placeholder="Cidade...">
+        <label for="estado">Estado</label>
+        <input id="estado" class="w-full h-[40px] outline-none border-b-2 border-black/25 focus:border-violet-500" type="text" name="estado" placeholder="Estado..">
+    </div>
+
+    <div id="alerta" class="fixed bottom-10 right-10 shadow-md rounded p-4 opacity-0 invisible duration-200"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
